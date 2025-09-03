@@ -2410,7 +2410,6 @@ php_hoedown_new_ex(zend_class_entry *ce, php_hoedown_t **ptr)
 
     zend_object_std_init(&intern->std, ce);
     object_properties_init(&intern->std, ce);
-    rebuild_object_properties(&intern->std);
 
     intern->std.handlers = &php_hoedown_handlers;
 
